@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="42dp"
+    android:orientation="horizontal">
+
+    <TextView
+        android:id="@+id/tv_header_pallet_carton_weighting_pallet_id"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.5"
+        android:background="@drawable/outline_right_bottom_dark"
+        android:gravity="center_vertical"
+        android:padding="4dp"
+        android:text="ID"/>
+
+    <TextView
+        android:id="@+id/tv_header_pallet_carton_weighting_weight"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.5"
+        android:background="@drawable/outline_right_bottom_dark"
+        android:gravity="center_vertical"
+        android:padding="4dp"
+        android:text="Weight"/>
+
+
+    <TextView
+        android:id="@+id/tv_header_pallet_carton_weighting_units"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/outline_right_bottom_dark"
+        android:gravity="center_vertical"
+        android:padding="4dp"
+        android:text="Units"/>
+
+    <TextView
+        android:id="@+id/tv_header_pallet_carton_weighting_gross"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/outline_right_bottom_dark"
+        android:gravity="center_vertical"
+        android:padding="4dp"
+        android:text="Gross" />
+
+    <TextView
+        android:id="@+id/tv_header_pallet_carton_weighting_remark"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.5"
+        android:background="@drawable/outline_right_bottom_dark"
+        android:gravity="center_vertical"
+        android:padding="4dp"
+        android:text="Remark"/>
+
+    <TextView
+        android:id="@+id/tv_header_pallet_carton_weighting_sum"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.5"
+        android:background="@drawable/outline_right_bottom_dark"
+        android:padding="4dp"
+        android:textColor="@color/caldroid_light_red"
+        android:textSize="18sp"
+        android:textAlignment="center"
+        android:text="@{count}"/>
+</LinearLayout>
